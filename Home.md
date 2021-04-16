@@ -1,1 +1,1 @@
-Welcome to the qzclllll wiki!
+* [M2進捗]([M2])
