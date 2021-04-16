@@ -1,1 +1,1 @@
-* [M2進捗]([M2])
+* [M2進捗](https://github.com/QIANZECHANG/qzclllll/wiki/M2)
